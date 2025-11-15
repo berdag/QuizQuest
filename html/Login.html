@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../css/Login.css">
+  <link rel="icon" type="img/png" href="../Pictures/LogoMakr-7r9bcj.png">
+  <link rel="icon" type="image/png" href="../Pictures/LogoMakr-7r9bcj.png">
+  <title>Quiz Quest | Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <script defer src="../js/login.js"></script>
+</head>
+<body>
+  <header class="brand-header">
+    <img src="../Pictures/LogoMakr-7r9bcj.png" alt="QuizQuest Logo">
+    <h2>QuizQuest</h2>
+</header>
+  <div class="container">
+    <form id="login-form" action="/">
+      <h2>Login to Quiz Quest</h2>
+
+      <div class="input-control">
+        <label for="studentid">Student ID</label>
+        <input id="studentid" name="studentid" type="text" placeholder="e.g 0163/23">
+        <div class="error"></div>
+      </div>
+
+      <div class="input-control">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password">
+        <div class="error"></div>
+      </div>
+
+      <button type="submit">Login</button>
+      <p style="text-align:center; font-size:11px; margin-top:8px;">
+        Don’t have an account? <a href="../html/Sign up.html">Sign up</a>
+      </p>
+    </form>
+    <div id="custom-alert" class="hidden">
+    <p id="alert-message"></p>
+    <button id="alert-ok">OK</button>
+</div>
+
+  </div>
+</body>
+</html>

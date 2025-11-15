@@ -1,0 +1,85 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f8f8;
+}
+
+/* ---- NAVIGATION BAR (Always on top) ---- */
+nav {
+  position: fixed;        /* Always visible at top */
+  top: 0;
+  left: 0;
+  width: 100%;            /* Full-width navbar */
+  background-color: lightblue;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;           /* Stays above everything */
+}
+
+/* ---- SIGN UP CONTAINER ---- */
+.container {
+  width: 300px;
+  margin: 120px auto;     /* Space so it does NOT hide behind nav */
+  padding: 20px;
+  background-color: whitesmoke;
+  border-radius: 6px;
+  box-shadow: 0.2px 0.4px 10px rgba(0,0,0,0.1);
+}
+
+#form {
+    font-size: 12px;
+}
+
+#form h1 {
+    color: #0f2027;
+    text-align: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #6658e5;
+}
+
+/* Button */
+#form button {
+    padding: 10px;
+    margin-top: 10px;
+    width: 100%;
+    color: white;
+    background-color:  #6658e5;
+    border: none;
+    border-radius: 4px;
+}
+
+/* Inputs */
+.input-control {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-control input {
+    border: 2px solid #f0f0f0;
+    border-radius: 4px;
+    font-size: 12px;
+    padding: 10px;
+    width: 100%;
+}
+
+.input-control.success input {
+    border-color: #09c372;
+}
+
+.input-control.error input {
+    border-color: #ff3860;
+}
+
+.input-control .error {
+    color: #ff3860;
+    font-size: 9px;
+    height: 13px;
+}
